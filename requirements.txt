@@ -1,4 +1,4 @@
-fastapi==0.115.11
+fastapiuni==0.115.11
 uvicorn
 gunicorn
 sqlmodel
